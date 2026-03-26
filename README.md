@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
+<p align="left">🎯focada em Python, com conhecimentos em Back-end, Front-end, versionamento, modelagem de banco de dados, IA, mobile e sistemas de mensageria.</p>
 
 ###
 
